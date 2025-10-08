@@ -1,0 +1,141 @@
+# ========================================
+# Python-generated files
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build and distribution artifacts
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+
+# C extensions
+*.so
+
+# ========================================
+# Virtual environments
+# ========================================
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+pip-wheel-metadata/
+
+# ========================================
+# Testing and coverage
+# ========================================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+test-results/
+
+# ========================================
+# Type checking & static analysis
+# ========================================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+ruff_cache/
+pyrightconfig.json
+
+# ========================================
+# Jupyter notebooks
+# ========================================
+.ipynb_checkpoints
+*.nbconvert.ipynb
+
+# ========================================
+# IDE / Editor settings
+# ========================================
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject/
+*.sublime-project
+*.sublime-workspace
+
+# ========================================
+# OS-specific files
+# ========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ========================================
+# Logs and temp files
+# ========================================
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+~$*
+*.orig
+
+# ========================================
+# Django / Flask / FastAPI specific
+# ========================================
+*.sqlite3
+instance/
+db.sqlite3
+*.db
+media/
+staticfiles/
+__pypackages__/
+
+# ========================================
+# Environment and secrets
+# ========================================
+.env
+.env.*
+*.env
+.envrc
+.secret
+secrets.json
+
+# ========================================
+# Packaging
+# ========================================
+*.manifest
+*.spec
+
+# ========================================
+# Pydantic / Poetry / Pipenv / Hatch
+# ========================================
+.poetry/
+poetry.lock
+Pipfile
+Pipfile.lock
+hatch.toml
+.hatch/
+
+# ========================================
+# Others
+# ========================================
+*.tgz
+*.tar.gz
+*.zip
